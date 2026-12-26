@@ -1,0 +1,52 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emory[Cc]aptures/
+/[Rr]ecordings/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.unityproj
+
+# Builds and crash dumps
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+sysinfo.txt
+
+# Baked lighting that is regenerated
+/Assets/Scenes/*/LightingData.asset*
+
+# Screenshots from tours are kept per round on purpose, but the raw capture dir is not
+/docs/critic/_tmp/
+
+# OS
+Thumbs.db
+.DS_Store
+Logs-*.log
+tools/blender_dl/
+
+# raw downloads (large, third-party licences); imported results live under Assets/Resources
+/Incoming/cars_raw/
+/Incoming/cars_src/
+/Incoming/chars_raw/
+/Incoming/ph_models/
+
+# Excluded multi-GB regenerable binary asset packs (regenerate via tools/)
+Assets/Art/Textures/wx_*/
+Assets/Resources/Places/PrivetDrive.fbx

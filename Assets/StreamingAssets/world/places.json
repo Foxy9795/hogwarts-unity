@@ -1,0 +1,153 @@
+{
+  "startPlace": "privet_drive",
+  "places": [
+    {
+      "id": "privet_drive",
+      "name": "Privet Drive",
+      "origin": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "groundSize": 0,
+      "groundColor": "#4b5a3a",
+      "hour": 15.3,
+      "spawns": [
+        {
+          "id": "pavement",
+          "pos": {
+            "x": 4.3,
+            "y": 0.15,
+            "z": -10
+          },
+          "yaw": 0
+        },
+        {
+          "id": "number4_front",
+          "pos": {
+            "x": -8,
+            "y": 0.1,
+            "z": 4
+          },
+          "yaw": 270
+        },
+        {
+          "id": "road_north",
+          "pos": {
+            "x": 0,
+            "y": 0.05,
+            "z": 60
+          },
+          "yaw": 180
+        },
+        {
+          "id": "cat_wall",
+          "pos": {
+            "x": -3.0,
+            "y": 0.1,
+            "z": 70
+          },
+          "yaw": 270
+        },
+        {
+          "id": "wisteria_walk",
+          "pos": {
+            "x": -12,
+            "y": 0.05,
+            "z": -80
+          },
+          "yaw": 270
+        },
+        {
+          "id": "mrs_figg",
+          "pos": {
+            "x": -33,
+            "y": 0.1,
+            "z": -77
+          },
+          "yaw": 0
+        },
+        {
+          "id": "playground",
+          "pos": {
+            "x": -42,
+            "y": 0.05,
+            "z": -93
+          },
+          "yaw": 0
+        }
+      ],
+      "blocks": [],
+      "prefab": "Places/PrivetDrive",
+      "lightsFile": "world/privet_lights.json",
+      "propsFile": "world/privet_props.json"
+    },
+    {
+      "id": "diagon_alley",
+      "name": "Diagon Alley",
+      "origin": {
+        "x": 300,
+        "y": 0,
+        "z": 0
+      },
+      "groundSize": 120,
+      "groundColor": "#6b645a",
+      "hour": 12,
+      "spawns": [
+        {
+          "id": "leaky_cauldron_back",
+          "pos": {
+            "x": 0,
+            "y": 0,
+            "z": -30
+          },
+          "yaw": 0
+        }
+      ],
+      "blocks": [
+        {
+          "name": "ShopsWest",
+          "pos": {
+            "x": -9,
+            "y": 5,
+            "z": 0
+          },
+          "size": {
+            "x": 6,
+            "y": 10,
+            "z": 80
+          },
+          "color": "#7d6e5c"
+        },
+        {
+          "name": "ShopsEast",
+          "pos": {
+            "x": 9,
+            "y": 5,
+            "z": 0
+          },
+          "size": {
+            "x": 6,
+            "y": 10,
+            "z": 80
+          },
+          "color": "#7d6e5c"
+        },
+        {
+          "name": "Gringotts",
+          "pos": {
+            "x": 0,
+            "y": 8,
+            "z": 48
+          },
+          "size": {
+            "x": 24,
+            "y": 16,
+            "z": 10
+          },
+          "color": "#b9b2a3"
+        }
+      ]
+    }
+  ]
+}
